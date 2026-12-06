@@ -127,7 +127,9 @@ const routes = [
       "sameAs": [
         "https://t.me/zhsculptures",
         "https://www.youtube.com/watch?v=2qI5Dl5ZJ5o",
-        "https://risu.ua/pershoobrazi-u-lvovi-predstavlena-vistavka-skulptur-rustama-zhurayeva_n165335"
+        "https://risu.ua/pershoobrazi-u-lvovi-predstavlena-vistavka-skulptur-rustama-zhurayeva_n165335",
+        "https://lvivskansen.org/skulptor-i-likar-art-balachka-na-bambetli-pro-dva-mystecztva-rustama-zhurayeva/",
+        "https://www.youtube.com/watch?v=EaZwdiVL7Tg"
       ]
     }
   },

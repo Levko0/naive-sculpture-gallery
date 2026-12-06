@@ -28,7 +28,9 @@ export const AboutPage: React.FC = () => {
     "sameAs": [
       "https://t.me/zhsculptures",
       "https://www.youtube.com/watch?v=2qI5Dl5ZJ5o",
-      "https://risu.ua/pershoobrazi-u-lvovi-predstavlena-vistavka-skulptur-rustama-zhurayeva_n165335"
+      "https://risu.ua/pershoobrazi-u-lvovi-predstavlena-vistavka-skulptur-rustama-zhurayeva_n165335",
+      "https://lvivskansen.org/skulptor-i-likar-art-balachka-na-bambetli-pro-dva-mystecztva-rustama-zhurayeva/",
+      "https://www.youtube.com/watch?v=EaZwdiVL7Tg"
     ]
   };
 
@@ -159,12 +161,64 @@ export const AboutPage: React.FC = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {/* Lviv Skansen Article Card */}
+          <a
+            href="https://lvivskansen.org/skulptor-i-likar-art-balachka-na-bambetli-pro-dva-mystecztva-rustama-zhurayeva/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex flex-col p-6 sm:p-8 bg-gallery-stone/30 gallery-card-border hover:bg-gallery-stone/60 hover:border-gallery-ink/30 transition-all"
+          >
+            <div className="flex items-center justify-between mb-4">
+              <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-gallery-ink">
+                <Newspaper className="w-4 h-4 text-amber-700" />
+                <span>{t.about.skansenArticleBadge}</span>
+              </div>
+              <ExternalLink className="w-4 h-4 text-gallery-muted group-hover:text-gallery-ink group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+            </div>
+            <h3 className="font-serif text-2xl text-gallery-ink font-medium mb-3 group-hover:text-neutral-950 transition-colors">
+              {t.about.skansenArticleTitle}
+            </h3>
+            <p className="text-sm text-gallery-muted font-light leading-relaxed mb-6">
+              {t.about.skansenArticleDesc}
+            </p>
+            <span className="mt-auto inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gallery-ink group-hover:underline">
+              {t.about.skansenArticleAction}
+              <ArrowRight className="w-3.5 h-3.5" />
+            </span>
+          </a>
+
+          {/* Lviv Skansen YouTube Video Card */}
+          <a
+            href="https://www.youtube.com/watch?v=EaZwdiVL7Tg"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex flex-col p-6 sm:p-8 bg-gallery-stone/30 gallery-card-border hover:bg-gallery-stone/60 hover:border-gallery-ink/30 transition-all"
+          >
+            <div className="flex items-center justify-between mb-4">
+              <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-gallery-ink">
+                <Video className="w-4 h-4 text-red-600" />
+                <span>{t.about.skansenVideoBadge}</span>
+              </div>
+              <ExternalLink className="w-4 h-4 text-gallery-muted group-hover:text-gallery-ink group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+            </div>
+            <h3 className="font-serif text-2xl text-gallery-ink font-medium mb-3 group-hover:text-neutral-950 transition-colors">
+              {t.about.skansenVideoTitle}
+            </h3>
+            <p className="text-sm text-gallery-muted font-light leading-relaxed mb-6">
+              {t.about.skansenVideoDesc}
+            </p>
+            <span className="mt-auto inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gallery-ink group-hover:underline">
+              {t.about.skansenVideoAction}
+              <ArrowRight className="w-3.5 h-3.5" />
+            </span>
+          </a>
+
           {/* YouTube Video Card */}
           <a
             href="https://www.youtube.com/watch?v=2qI5Dl5ZJ5o"
             target="_blank"
             rel="noopener noreferrer"
-            className="group block p-6 sm:p-8 bg-gallery-stone/30 gallery-card-border hover:bg-gallery-stone/60 hover:border-gallery-ink/30 transition-all"
+            className="group flex flex-col p-6 sm:p-8 bg-gallery-stone/30 gallery-card-border hover:bg-gallery-stone/60 hover:border-gallery-ink/30 transition-all"
           >
             <div className="flex items-center justify-between mb-4">
               <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-gallery-ink">
@@ -179,7 +233,7 @@ export const AboutPage: React.FC = () => {
             <p className="text-sm text-gallery-muted font-light leading-relaxed mb-6">
               {t.about.videoDesc}
             </p>
-            <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gallery-ink group-hover:underline">
+            <span className="mt-auto inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gallery-ink group-hover:underline">
               {t.about.videoAction}
               <ArrowRight className="w-3.5 h-3.5" />
             </span>
@@ -190,7 +244,7 @@ export const AboutPage: React.FC = () => {
             href="https://risu.ua/pershoobrazi-u-lvovi-predstavlena-vistavka-skulptur-rustama-zhurayeva_n165335"
             target="_blank"
             rel="noopener noreferrer"
-            className="group block p-6 sm:p-8 bg-gallery-stone/30 gallery-card-border hover:bg-gallery-stone/60 hover:border-gallery-ink/30 transition-all"
+            className="group flex flex-col p-6 sm:p-8 bg-gallery-stone/30 gallery-card-border hover:bg-gallery-stone/60 hover:border-gallery-ink/30 transition-all"
           >
             <div className="flex items-center justify-between mb-4">
               <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-gallery-ink">
@@ -205,7 +259,7 @@ export const AboutPage: React.FC = () => {
             <p className="text-sm text-gallery-muted font-light leading-relaxed mb-6">
               {t.about.articleDesc}
             </p>
-            <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gallery-ink group-hover:underline">
+            <span className="mt-auto inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gallery-ink group-hover:underline">
               {t.about.articleAction}
               <ArrowRight className="w-3.5 h-3.5" />
             </span>
