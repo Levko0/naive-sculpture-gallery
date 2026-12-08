@@ -900,5 +900,293 @@ export const INITIAL_MOCK_SCULPTURES: Sculpture[] = [
     "is_featured": true,
     "created_at": "2026-11-27T09:44:40Z",
     "updated_at": "2026-11-27T09:44:40Z"
+  },
+  {
+    "id": "sculpt-032",
+    "slug": "obiimy-piskovyk",
+    "title_ua": "Обійми",
+    "title_en": "Embrace",
+    "story_ua": "Теплий кам’яний рельєф зі світлого пісковику з природними вохристими відтінками, що увічнює мить тихої близькості й довіри. Дві постаті схиляють голови одна до одної, огортаючи себе міцними, ніжними обіймами. Лаконічні лінії та жива фактура тесаної брили наповнюють композицію глибоким спокоєм і людським теплом.",
+    "story_en": "A warm carved relief in pale sandstone touched with natural ochre tones, capturing a quiet moment of closeness and trust. Two figures incline their heads together, enfolding one another in a tender, protective embrace, while raw chiseled textures give the stone timeless intimacy and serenity.",
+    "material_ua": "Пісковик",
+    "material_en": "Sandstone",
+    "year": 2026,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 80000,
+    "price_eur": 1800,
+    "price_usd": 1950,
+    "dimensions": {
+      "height_cm": 48.0,
+      "width_cm": 38.0,
+      "depth_cm": 14.0,
+      "weight_kg": 24.0
+    },
+    "photos": [
+      {
+        "url": "/sculptures/obiimy.webp",
+        "alt_ua": "Обійми — скульптура з пісковику, 48×38×14 см, 2026",
+        "alt_en": "Embrace — sandstone relief sculpture, 48×38×14 cm, 2026",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "AVAILABLE",
+    "display_order": 26,
+    "is_featured": true,
+    "created_at": "2026-12-08T13:45:00Z",
+    "updated_at": "2026-12-08T13:45:00Z"
+  },
+  {
+    "id": "sculpt-033",
+    "slug": "arkhanhel-mykhail-2025",
+    "title_ua": "Архангел Михаїл",
+    "title_en": "Archangel Michael",
+    "story_ua": "Монументальна постать Архангела Михаїла, висічена з теплого пісковику на дерев’яній основі. Небесний воїн із заплющеними у внутрішній молитві очима спирається на меч, а поруч тримає щит із різьбленим написом «КТО ЯКО БОГ». Скульптуру увінчує тонкий мідний німб, що підкреслює сакральну велич образу.",
+    "story_en": "A dignified standing figure of Archangel Michael sculpted from warm sandstone atop a solid wood plinth. With eyes closed in quiet prayer, the celestial guardian rests both hands upon his sword beside a shield inscribed “WHO IS LIKE GOD”, crowned by a delicate copper halo.",
+    "material_ua": "Пісковик",
+    "material_en": "Sandstone",
+    "year": 2025,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 48000,
+    "price_eur": 1080,
+    "price_usd": 1170,
+    "dimensions": {
+      "height_cm": 64.0,
+      "width_cm": 21.0,
+      "depth_cm": 14.0,
+      "weight_kg": 19.0
+    },
+    "photos": [
+      {
+        "url": "/sculptures/arkhanhel-mykhail-2025.webp",
+        "alt_ua": "Архангел Михаїл — скульптура з пісковику з мечем і щитом, 64×21×14 см, 2025",
+        "alt_en": "Archangel Michael — sandstone sculpture with sword and shield, 64×21×14 cm, 2025",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 27,
+    "is_featured": true,
+    "created_at": "2026-12-08T13:45:10Z",
+    "updated_at": "2026-12-08T13:45:10Z"
+  },
+  {
+    "id": "sculpt-034",
+    "slug": "zub-marmur",
+    "title_ua": "Зуб",
+    "title_en": "Tooth",
+    "story_ua": "Дотепна мінімалістична мініатюра з білосніжного мармуру, встановлена на тонкому стрижні над лаконічною дерев’яною підставкою. М’які, делікатно виліплені грані світлого каменю перетворюють несподіваний побутовий символ на легкий і витончений сучасний арт-об’єкт.",
+    "story_en": "A witty minimalist sculpture carved from luminous white marble and poised on a slender stem above a clean square wooden plinth. Softly contoured stone surfaces transform an unexpected everyday motif into a refined contemporary art object.",
+    "material_ua": "Мармур",
+    "material_en": "Marble",
+    "year": 2026,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 18000,
+    "price_eur": 405,
+    "price_usd": 440,
+    "dimensions": {
+      "height_cm": 17.0,
+      "width_cm": 7.0,
+      "depth_cm": 6.0,
+      "weight_kg": 1.4
+    },
+    "photos": [
+      {
+        "url": "/sculptures/zub-marmur.webp",
+        "alt_ua": "Зуб — скульптура з білого мармуру на дерев’яній підставці, 17×7×6 см",
+        "alt_en": "Tooth — white marble sculpture on wooden pedestal, 17×7×6 cm",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 28,
+    "is_featured": true,
+    "created_at": "2026-12-08T13:45:20Z",
+    "updated_at": "2026-12-08T13:45:20Z"
+  },
+  {
+    "id": "sculpt-035",
+    "slug": "kobzar-marmur",
+    "title_ua": "Кобзар",
+    "title_en": "Kobzar",
+    "story_ua": "Світлий камерний образ Тараса Шевченка, вирізьблений з іскристого білого мармуру на дубовій підставці. Вусатий поет у глибокій задумі притискає до грудей книгу з різьбленим написом «КОБЗАР» на корінці. М’яка наївна пластика робить цей знаковий образ близьким, теплим і по-людськи щирим.",
+    "story_en": "An intimate portrait figure of Taras Shevchenko carved from luminous white marble on an oak pedestal. Lost in quiet reflection, the mustachioed poet clasps a book inscribed “KOBZAR” along its spine, rendered with tender folk simplicity and warmth.",
+    "material_ua": "Мармур",
+    "material_en": "Marble",
+    "year": 2026,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 26000,
+    "price_eur": 585,
+    "price_usd": 635,
+    "dimensions": {
+      "height_cm": 28.0,
+      "width_cm": 9.0,
+      "depth_cm": 8.0,
+      "weight_kg": 3.2
+    },
+    "photos": [
+      {
+        "url": "/sculptures/kobzar-marmur.webp",
+        "alt_ua": "Кобзар — скульптура з білого мармуру на дубовій підставці, 28×9×8 см, 2026",
+        "alt_en": "Kobzar — white marble sculpture on oak base, 28×9×8 cm, 2026",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 29,
+    "is_featured": true,
+    "created_at": "2026-12-08T13:45:30Z",
+    "updated_at": "2026-12-08T13:45:30Z"
+  },
+  {
+    "id": "sculpt-036",
+    "slug": "heisha-marmur",
+    "title_ua": "Гейша",
+    "title_en": "Geisha",
+    "story_ua": "Витончена вертикальна фігура гейші, висічена з білого мармуру. Традиційна зачіска, спокійний погляд, складки кімоно та віяло, притиснуте до грудей, створюють гармонійний силует, у якому східна грація делікатно поєднується з авторською наївною пластикою.",
+    "story_en": "A slender, graceful standing figure of a geisha sculpted from white marble. Framed by a traditional updo, flowing kimono folds, and a folded fan held softly to her chest, the piece unites Eastern poise with the artist’s signature naive stone carving.",
+    "material_ua": "Мармур",
+    "material_en": "Marble",
+    "year": 2026,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 42000,
+    "price_eur": 945,
+    "price_usd": 1025,
+    "dimensions": {
+      "height_cm": 58.0,
+      "width_cm": 9.0,
+      "depth_cm": 8.0,
+      "weight_kg": 6.5
+    },
+    "photos": [
+      {
+        "url": "/sculptures/heisha-marmur.webp",
+        "alt_ua": "Гейша — скульптура з білого мармуру з віялом, 58×9×8 см, 2026",
+        "alt_en": "Geisha — white marble sculpture with fan, 58×9×8 cm, 2026",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 30,
+    "is_featured": true,
+    "created_at": "2026-12-08T13:45:40Z",
+    "updated_at": "2026-12-08T13:45:40Z"
+  },
+  {
+    "id": "sculpt-037",
+    "slug": "anhelyk-marmur-2026",
+    "title_ua": "Ангелик",
+    "title_en": "Little Angel",
+    "story_ua": "Світлий образ співочого ангелика, вирізьблений із білого мармуру на дубовій основі. Високо підняті крила обрамляють спокійний лик із заплющеними очима, а на грудях видніється тонкий різьблений хрестик. Чистота білого каменю наповнює камерну скульптуру відчуттям світла, тиші та небесного оберегу.",
+    "story_en": "A luminous singing angel carved from pure white marble on a warm oak base. Sweeping upward wings frame a serene face with closed eyes and a delicately carved cross pendant at the chest, filling this intimate work with stillness and grace.",
+    "material_ua": "Мармур",
+    "material_en": "Marble",
+    "year": 2026,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 28000,
+    "price_eur": 630,
+    "price_usd": 680,
+    "dimensions": {
+      "height_cm": 23.0,
+      "width_cm": 14.0,
+      "depth_cm": 9.0,
+      "weight_kg": 3.4
+    },
+    "photos": [
+      {
+        "url": "/sculptures/anhelyk-marmur-2026.webp",
+        "alt_ua": "Ангелик — скульптура з білого мармуру на дубовій підставці, 23×14×9 см, 2026",
+        "alt_en": "Little Angel — white marble sculpture on oak pedestal, 23×14×9 cm, 2026",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 31,
+    "is_featured": true,
+    "created_at": "2026-12-08T13:45:50Z",
+    "updated_at": "2026-12-08T13:45:50Z"
+  },
+  {
+    "id": "sculpt-038",
+    "slug": "maty-z-dytiam-piskovyk",
+    "title_ua": "Мати з дитям",
+    "title_en": "Mother and Child",
+    "story_ua": "Ніжна композиція з теплого пісковику на дубовій підставці, що оспівує материнську любов і тихий спокій. Мати з м’яко схиленою головою та заплющеними очима дбайливо пригортає до себе немовля, а природні сколи кам’яної брили створюють навколо них затишний захисний ореол.",
+    "story_en": "A tender sandstone sculpture on an oak base celebrating maternal devotion and quiet peace. With her head gently tilted and eyes closed, a mother cradles her child against her heart while raw natural stone edges form a protective halo around them.",
+    "material_ua": "Пісковик",
+    "material_en": "Sandstone",
+    "year": 2026,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 38000,
+    "price_eur": 855,
+    "price_usd": 925,
+    "dimensions": {
+      "height_cm": 48.0,
+      "width_cm": 22.0,
+      "depth_cm": 13.0,
+      "weight_kg": 14.5
+    },
+    "photos": [
+      {
+        "url": "/sculptures/maty-z-dytiam.webp",
+        "alt_ua": "Мати з дитям — скульптура з пісковику на дубовій підставці, 48×22×13 см, 2026",
+        "alt_en": "Mother and Child — sandstone sculpture on oak base, 48×22×13 cm, 2026",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 32,
+    "is_featured": true,
+    "created_at": "2026-12-08T13:46:00Z",
+    "updated_at": "2026-12-08T13:46:00Z"
+  },
+  {
+    "id": "sculpt-039",
+    "slug": "mamai-piskovyk",
+    "title_ua": "Мамай",
+    "title_en": "Cossack Mamai",
+    "story_ua": "Виразний народний рельєф Козака Мамая, висічений із червонуватого пісковику. Вусатий козак-філософ із заплющеними очима грає на кобзі, поруч із ним — вірний кінь і традиційний глек біля ніг. Глибока фактура каменю та наївна монументальність втілюють незламний дух української волі й пісні.",
+    "story_en": "An expressive folk relief of Cossack Mamai carved from warm reddish sandstone. The mustachioed Cossack philosopher plays his kobza with closed eyes beside his loyal steed and a traditional earthen vessel, embodying the enduring spirit of Ukrainian freedom and song.",
+    "material_ua": "Пісковик",
+    "material_en": "Sandstone",
+    "year": 2026,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 44000,
+    "price_eur": 990,
+    "price_usd": 1070,
+    "dimensions": {
+      "height_cm": 46.0,
+      "width_cm": 30.0,
+      "depth_cm": 13.0,
+      "weight_kg": 19.5
+    },
+    "photos": [
+      {
+        "url": "/sculptures/mamai.webp",
+        "alt_ua": "Мамай — скульптура з пісковику, 46×30×13 см, 2026",
+        "alt_en": "Cossack Mamai — sandstone relief sculpture, 46×30×13 cm, 2026",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 33,
+    "is_featured": true,
+    "created_at": "2026-12-08T13:46:10Z",
+    "updated_at": "2026-12-08T13:46:10Z"
   }
 ];
