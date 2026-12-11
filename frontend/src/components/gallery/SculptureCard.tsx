@@ -11,7 +11,7 @@ interface SculptureCardProps {
 }
 
 export const SculptureCard: React.FC<SculptureCardProps> = ({ sculpture, index }) => {
-  const { language } = useLanguage();
+  const { language, t } = useLanguage();
 
   const title = language === 'UA' ? sculpture.title_ua : sculpture.title_en;
   const material = language === 'UA' ? sculpture.material_ua : sculpture.material_en;
@@ -67,19 +67,17 @@ export const SculptureCard: React.FC<SculptureCardProps> = ({ sculpture, index }
           </p>
         </div>
 
-        {/* Footer row: Dimensions & Price */}
+        {/* Footer row: Dimensions & Gifted status */}
         <div className="pt-3 border-t border-gallery-border/40 flex items-center justify-between text-xs">
           <div className="text-gallery-muted tabular-nums">
             {height_cm} × {width_cm} × {depth_cm} cm
           </div>
 
-          <div className="font-medium text-gallery-ink tabular-nums text-sm">
-            {sculpture.status === 'SOLD' ? (
-              <span className="text-gallery-muted italic">Продано</span>
-            ) : (
-              <span>{sculpture.price_uah.toLocaleString()} ₴</span>
-            )}
-          </div>
+          {sculpture.status === 'SOLD' && (
+            <div className="font-medium text-gallery-ink text-sm">
+              <span className="text-gallery-muted italic">{t.sculpture.sold}</span>
+            </div>
+          )}
         </div>
       </div>
     </article>

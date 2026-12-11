@@ -131,9 +131,6 @@ export const OrdersManager: React.FC<OrdersManagerProps> = ({ onOrdersUpdated })
                   <h4 className="font-serif text-xl sm:text-2xl text-gallery-ink font-medium mt-1">
                     {order.sculpture_title_ua}
                   </h4>
-                  <div className="text-xs text-gallery-muted">
-                    Сума: <strong className="text-gallery-ink font-medium">{order.price_uah.toLocaleString()} ₴</strong>
-                  </div>
                 </div>
 
                 {/* Status Badge */}
@@ -145,7 +142,7 @@ export const OrdersManager: React.FC<OrdersManagerProps> = ({ onOrdersUpdated })
                   )}
                   {isPaid && (
                     <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800 border border-emerald-200">
-                      Картку оплачено • Продано
+                      Картку оплачено • Подаровано
                     </span>
                   )}
                   {isShipped && (

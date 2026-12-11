@@ -222,9 +222,6 @@ export const AcquisitionModal: React.FC<AcquisitionModalProps> = ({
                   {sculpture.year}
                 </span>
               </div>
-              <div className="font-semibold text-gallery-ink text-sm tabular-nums">
-                {sculpture.price_uah.toLocaleString()} ₴
-              </div>
             </div>
 
             {error && (

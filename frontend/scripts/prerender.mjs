@@ -149,12 +149,11 @@ const routes = [
 
 // Add each sculpture
 for (const s of sculptures) {
-  const isAvailable = s.status === 'AVAILABLE';
   const sculptureUrl = `${DOMAIN}/sculpture/${s.slug}`;
   routes.push({
     url: `/sculpture/${s.slug}`,
     title: `${s.title_ua} | Рустам Жураєв`,
-    description: `${s.title_ua} (${s.year}) — ${s.edition_ua || 'унікальний оригінал'}. ${s.material_ua}. ${s.story_ua ? s.story_ua.slice(0, 140) + '...' : ''}`,
+    description: `${s.title_ua} (${s.year}) — ${s.edition_ua || 'унікальний оригінал'}. ${s.material_ua}.`,
     image: s.photos?.[0]?.url || '/sculptures/anhelyk.webp',
     type: 'article',
     jsonLd: {
@@ -172,7 +171,6 @@ for (const s of sculptures) {
           },
           "artMedium": s.material_ua,
           "artform": "Sculpture",
-          "description": s.story_ua,
           "image": s.photos?.[0]?.url ? (s.photos[0].url.startsWith('http') ? s.photos[0].url : `${DOMAIN}${s.photos[0].url}`) : undefined,
           "width": {
             "@type": "Distance",
@@ -185,14 +183,6 @@ for (const s of sculptures) {
           "depth": {
             "@type": "Distance",
             "name": `${s.dimensions?.depth_cm || ''} см`
-          },
-          "offers": {
-            "@type": "Offer",
-            "url": sculptureUrl,
-            "price": s.price_uah,
-            "priceCurrency": "UAH",
-            "itemCondition": "https://schema.org/NewCondition",
-            "availability": isAvailable ? "https://schema.org/InStock" : "https://schema.org/SoldOut"
           }
         },
         {

@@ -17,7 +17,7 @@ export const dictionaries = {
     filter: {
       all: "Всі роботи",
       available: "В наявності",
-      sold: "Архів (Продані)",
+      sold: "Архів (Подаровані)",
       allMaterials: "Всі матеріали",
       sandstone: "Пісковик",
       limestone: "Вапняк",
@@ -31,7 +31,7 @@ export const dictionaries = {
     sculpture: {
       available: "В наявності",
       reserved: "Заброньовано",
-      sold: "Продано",
+      sold: "Подаровано",
       uniquePiece: "Єдиний екземпляр",
       dimensions: "Розміри",
       height: "Висота",
@@ -158,7 +158,7 @@ export const dictionaries = {
       passwordLabel: "Пароль",
       loginBtn: "Увійти в панель",
       statusPending: "Очікує узгодження",
-      statusPaid: "Оплачено (Продано)",
+      statusPaid: "Оплачено (Подаровано)",
       statusShipped: "Відправлено",
       statusCancelled: "Скасовано",
       markPaid: "Картку оплачено",
@@ -198,7 +198,7 @@ export const dictionaries = {
     filter: {
       all: "All Works",
       available: "Available",
-      sold: "Archive / Sold",
+      sold: "Archive (Gifted)",
       allMaterials: "All Materials",
       sandstone: "Sandstone",
       limestone: "Limestone",
@@ -212,7 +212,7 @@ export const dictionaries = {
     sculpture: {
       available: "Available",
       reserved: "Reserved",
-      sold: "Sold",
+      sold: "Gifted",
       uniquePiece: "Unique Original",
       dimensions: "Dimensions",
       height: "Height",
@@ -339,7 +339,7 @@ export const dictionaries = {
       passwordLabel: "Password",
       loginBtn: "Enter Dashboard",
       statusPending: "Pending Coordination",
-      statusPaid: "Paid (Sold)",
+      statusPaid: "Paid (Gifted)",
       statusShipped: "Shipped",
       statusCancelled: "Cancelled",
       markPaid: "Mark as Paid",

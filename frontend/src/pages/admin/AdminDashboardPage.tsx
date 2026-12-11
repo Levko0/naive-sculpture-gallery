@@ -187,7 +187,6 @@ export const AdminDashboardPage: React.FC = () => {
                     <th className="py-3 px-4">Фото</th>
                     <th className="py-3 px-4">Назва</th>
                     <th className="py-3 px-4">Розміри</th>
-                    <th className="py-3 px-4">Ціна</th>
                     <th className="py-3 px-4">Статус</th>
                     <th className="py-3 px-4 text-right">Дії</th>
                   </tr>
@@ -222,9 +221,6 @@ export const AdminDashboardPage: React.FC = () => {
                         </td>
                         <td className="py-3 px-4 tabular-nums text-gallery-muted">
                           {sculpture.dimensions.height_cm} × {sculpture.dimensions.width_cm} × {sculpture.dimensions.depth_cm} cm
-                        </td>
-                        <td className="py-3 px-4 tabular-nums font-semibold text-gallery-ink">
-                          {sculpture.price_uah.toLocaleString()} ₴
                         </td>
                         <td className="py-3 px-4">
                           <StatusBadge status={sculpture.status} size="sm" />

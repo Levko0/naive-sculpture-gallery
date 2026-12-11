@@ -22,14 +22,9 @@ export const SculptureEditorModal: React.FC<SculptureEditorModalProps> = ({
   const [titleUa, setTitleUa] = useState('');
   const [titleEn, setTitleEn] = useState('');
   const [slug, setSlug] = useState('');
-  const [storyUa, setStoryUa] = useState('');
-  const [storyEn, setStoryEn] = useState('');
   const [materialUa, setMaterialUa] = useState('Шамотна глина, ангоби');
   const [materialEn, setMaterialEn] = useState('Chamotte clay, raw engobes');
   const [year, setYear] = useState(new Date().getFullYear());
-  const [priceUah, setPriceUah] = useState(18000);
-  const [priceEur, setPriceEur] = useState<number | undefined>(420);
-  const [priceUsd, setPriceUsd] = useState<number | undefined>(460);
   const [heightCm, setHeightCm] = useState(30);
   const [widthCm, setWidthCm] = useState(20);
   const [depthCm, setDepthCm] = useState(18);
@@ -46,14 +41,9 @@ export const SculptureEditorModal: React.FC<SculptureEditorModalProps> = ({
       setTitleUa(sculpture.title_ua);
       setTitleEn(sculpture.title_en);
       setSlug(sculpture.slug);
-      setStoryUa(sculpture.story_ua);
-      setStoryEn(sculpture.story_en);
       setMaterialUa(sculpture.material_ua);
       setMaterialEn(sculpture.material_en);
       setYear(sculpture.year);
-      setPriceUah(sculpture.price_uah);
-      setPriceEur(sculpture.price_eur);
-      setPriceUsd(sculpture.price_usd);
       setHeightCm(sculpture.dimensions.height_cm);
       setWidthCm(sculpture.dimensions.width_cm);
       setDepthCm(sculpture.dimensions.depth_cm);
@@ -66,8 +56,6 @@ export const SculptureEditorModal: React.FC<SculptureEditorModalProps> = ({
       setTitleUa('');
       setTitleEn('');
       setSlug('');
-      setStoryUa('');
-      setStoryEn('');
       setPhotos([]);
       setStatus('AVAILABLE');
     }
@@ -111,16 +99,16 @@ export const SculptureEditorModal: React.FC<SculptureEditorModalProps> = ({
         title_ua: titleUa.trim(),
         title_en: titleEn.trim(),
         slug: slug.trim().toLowerCase(),
-        story_ua: storyUa.trim(),
-        story_en: storyEn.trim(),
+        story_ua: '',
+        story_en: '',
         material_ua: materialUa.trim(),
         material_en: materialEn.trim(),
         year: Number(year),
         edition_ua: 'Єдиний екземпляр',
         edition_en: 'Unique original',
-        price_uah: Number(priceUah),
-        price_eur: priceEur ? Number(priceEur) : undefined,
-        price_usd: priceUsd ? Number(priceUsd) : undefined,
+        price_uah: 0,
+        price_eur: undefined,
+        price_usd: undefined,
         dimensions: {
           height_cm: Number(heightCm),
           width_cm: Number(widthCm),
@@ -231,37 +219,13 @@ export const SculptureEditorModal: React.FC<SculptureEditorModalProps> = ({
               >
                 <option value="AVAILABLE">В наявності (AVAILABLE)</option>
                 <option value="RESERVED">Заброньовано (RESERVED)</option>
-                <option value="SOLD">Продано / Архів (SOLD)</option>
+                <option value="SOLD">Подаровано / Архів (SOLD)</option>
               </select>
             </div>
           </div>
 
-          {/* Prices & Year */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-            <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-gallery-ink mb-1">
-                Ціна (₴ UAH) <span className="text-red-500">*</span>
-              </label>
-              <input
-                type="number"
-                required
-                min={1}
-                value={priceUah}
-                onChange={(e) => setPriceUah(Number(e.target.value))}
-                className="w-full text-sm bg-gallery-milk border border-gallery-border rounded px-3 py-2 text-gallery-ink tabular-nums"
-              />
-            </div>
-            <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-gallery-ink mb-1">
-                Ціна (€ EUR)
-              </label>
-              <input
-                type="number"
-                value={priceEur || ''}
-                onChange={(e) => setPriceEur(e.target.value ? Number(e.target.value) : undefined)}
-                className="w-full text-sm bg-gallery-milk border border-gallery-border rounded px-3 py-2 text-gallery-ink tabular-nums"
-              />
-            </div>
+          {/* Year & Display Order */}
+          <div className="grid grid-cols-2 gap-4">
             <div>
               <label className="block text-xs font-semibold uppercase tracking-wider text-gallery-ink mb-1">
                 Рік
@@ -359,32 +323,6 @@ export const SculptureEditorModal: React.FC<SculptureEditorModalProps> = ({
                 type="text"
                 value={materialEn}
                 onChange={(e) => setMaterialEn(e.target.value)}
-                className="w-full text-sm bg-gallery-milk border border-gallery-border rounded px-3 py-2 text-gallery-ink"
-              />
-            </div>
-          </div>
-
-          {/* Stories */}
-          <div className="space-y-4">
-            <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-gallery-ink mb-1">
-                Історія та концепція образу (UA)
-              </label>
-              <textarea
-                rows={3}
-                value={storyUa}
-                onChange={(e) => setStoryUa(e.target.value)}
-                className="w-full text-sm bg-gallery-milk border border-gallery-border rounded px-3 py-2 text-gallery-ink"
-              />
-            </div>
-            <div>
-              <label className="block text-xs font-semibold uppercase tracking-wider text-gallery-ink mb-1">
-                Story & Concept (EN)
-              </label>
-              <textarea
-                rows={3}
-                value={storyEn}
-                onChange={(e) => setStoryEn(e.target.value)}
                 className="w-full text-sm bg-gallery-milk border border-gallery-border rounded px-3 py-2 text-gallery-ink"
               />
             </div>

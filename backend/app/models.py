@@ -46,8 +46,8 @@ class SculptureBase(BaseModel):
     title_ua: str = Field(min_length=2, max_length=150, description="Ukrainian title")
     title_en: str = Field(min_length=2, max_length=150, description="English title")
     slug: str = Field(min_length=2, max_length=150, description="URL-friendly unique slug")
-    story_ua: str = Field(min_length=10, description="Artist story / concept in Ukrainian")
-    story_en: str = Field(min_length=10, description="Artist story / concept in English")
+    story_ua: str = Field(default="", description="Artist story / concept in Ukrainian")
+    story_en: str = Field(default="", description="Artist story / concept in English")
     material_ua: str = Field(min_length=2, description="Material in Ukrainian (e.g., Глина, Шамот)")
     material_en: str = Field(min_length=2, description="Material in English (e.g., Clay, Chamotte)")
     technique_ua: Optional[str] = None
@@ -55,7 +55,7 @@ class SculptureBase(BaseModel):
     year: int = Field(ge=2000, le=2050, default=2024)
     edition_ua: str = Field(default="Єдиний екземпляр")
     edition_en: str = Field(default="Unique original")
-    price_uah: int = Field(gt=0, description="Price in Ukrainian Hryvnia")
+    price_uah: int = Field(default=0, ge=0, description="Price in Ukrainian Hryvnia")
     price_eur: Optional[int] = None
     price_usd: Optional[int] = None
     dimensions: SculptureDimensions

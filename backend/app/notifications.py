@@ -30,7 +30,6 @@ def format_order_notification_email(order: Dict[str, Any]) -> str:
     buyer_name = order.get("buyer_name", "Anonymous")
     sculpture_title_ua = order.get("sculpture_title_ua", "Скульптура")
     sculpture_title_en = order.get("sculpture_title_en", "Sculpture")
-    price_uah = order.get("price_uah", 0)
     is_inquiry = order.get("is_inquiry", False)
     contact_channel = order.get("contact_channel", "TELEGRAM")
     telegram_handle = order.get("telegram_handle", "")
@@ -62,7 +61,6 @@ def format_order_notification_email(order: Dict[str, Any]) -> str:
 1. СКУЛЬПТУРА:
 ----------------------------------------------------
 - Назва: {sculpture_title_ua} ({sculpture_title_en})
-- Сума: {price_uah:n} ₴
 - Тип запиту: {"Запит на повтор/схожу роботу" if is_inquiry else "Пряме бронювання оригіналу"}
 
 2. КОНТАКТИ ПОКУПЦЯ:
@@ -101,7 +99,6 @@ def format_artist_order_notification_html(order: Dict[str, Any]) -> str:
     buyer_name = html.escape(str(order.get("buyer_name", "Anonymous")))
     sculpture_title_ua = html.escape(str(order.get("sculpture_title_ua", "Скульптура")))
     sculpture_title_en = html.escape(str(order.get("sculpture_title_en", "Sculpture")))
-    price_uah = order.get("price_uah", 0)
     is_inquiry = order.get("is_inquiry", False)
     contact_channel = html.escape(str(order.get("contact_channel", "TELEGRAM")))
     raw_telegram = str(order.get("telegram_handle", "") or "")
@@ -160,12 +157,9 @@ def format_artist_order_notification_html(order: Dict[str, Any]) -> str:
     </div>
 
     <div style="background-color: #FAF8F5; border: 1px solid #E4DFD7; padding: 18px; margin-bottom: 20px; border-radius: 4px;">
-      <h2 style="font-family: Georgia, serif; font-size: 18px; margin: 0 0 8px 0; color: #18181B;">
+      <h2 style="font-family: Georgia, serif; font-size: 18px; margin: 0; color: #18181B;">
         {sculpture_title_ua} <span style="font-size: 14px; font-weight: normal; color: #71717A;">({sculpture_title_en})</span>
       </h2>
-      <div style="font-size: 15px; font-weight: 600; color: #18181B;">
-        Сума: {price_uah:n} ₴
-      </div>
     </div>
 
     <div style="border: 1px solid #E4DFD7; padding: 18px; margin-bottom: 20px; border-radius: 4px;">
@@ -235,7 +229,6 @@ def format_buyer_confirmation_email(order: Dict[str, Any]) -> Dict[str, str]:
     reservation_code = order.get("reservation_code", "NSG-ORDER")
     buyer_name = order.get("buyer_name", "")
     sculpture_title = order.get("sculpture_title_en" if is_en else "sculpture_title_ua", "Sculpture")
-    price_uah = order.get("price_uah", 0)
     contact_channel = order.get("contact_channel", "TELEGRAM")
     telegram_handle = order.get("telegram_handle", "")
     email = order.get("email", "")
@@ -275,7 +268,6 @@ Thank you for your appreciation of handcrafted stone sculpture in the Ukrainian 
 RESERVATION DETAILS:
 ------------------------------------------------------------
 - Sculpture: {sculpture_title}
-- Price: {price_uah:n} UAH
 - Reservation Code: {reservation_code}
 - Preferred Contact: {channel_desc}
 - Delivery Destination: {delivery_city} ({delivery_method})
@@ -331,10 +323,6 @@ Rustam Zhuraiev Stone Sculpture Gallery
           <td style="padding: 6px 0; font-weight: 600; color: #18181B;">{h_sculpture_title}</td>
         </tr>
         <tr>
-          <td style="padding: 6px 0; color: #71717A;">Price:</td>
-          <td style="padding: 6px 0; font-weight: 600; color: #18181B;">{price_uah:n} UAH</td>
-        </tr>
-        <tr>
           <td style="padding: 6px 0; color: #71717A;">Delivery:</td>
           <td style="padding: 6px 0; color: #18181B;">{h_delivery_city} ({h_delivery_method})</td>
         </tr>
@@ -385,7 +373,6 @@ Rustam Zhuraiev Stone Sculpture Gallery
 ДЕТАЛІ БРОНЮВАННЯ:
 ------------------------------------------------------------
 - Скульптура: {sculpture_title}
-- Вартість: {price_uah:n} ₴
 - Код бронювання: {reservation_code}
 - Бажаний спосіб зв'язку: {channel_desc}
 - Місто та служба доставки: {delivery_city} ({delivery_method})
@@ -439,10 +426,6 @@ Rustam Zhuraiev Stone Sculpture Gallery
         <tr>
           <td style="padding: 6px 0; color: #71717A; width: 40%;">Скульптура:</td>
           <td style="padding: 6px 0; font-weight: 600; color: #18181B;">{h_sculpture_title}</td>
-        </tr>
-        <tr>
-          <td style="padding: 6px 0; color: #71717A;">Сума:</td>
-          <td style="padding: 6px 0; font-weight: 600; color: #18181B;">{price_uah:n} ₴</td>
         </tr>
         <tr>
           <td style="padding: 6px 0; color: #71717A;">Доставка:</td>

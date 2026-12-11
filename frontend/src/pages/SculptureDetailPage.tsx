@@ -81,7 +81,6 @@ export const SculptureDetailPage: React.FC = () => {
   }
 
   const title = language === 'UA' ? sculpture.title_ua : sculpture.title_en;
-  const story = language === 'UA' ? sculpture.story_ua : sculpture.story_en;
   const material = language === 'UA' ? sculpture.material_ua : sculpture.material_en;
   const edition = language === 'UA' ? sculpture.edition_ua : sculpture.edition_en;
 
@@ -104,7 +103,6 @@ export const SculptureDetailPage: React.FC = () => {
     },
     "artMedium": material,
     "artform": "Sculpture",
-    "description": story,
     "image": sculpture.photos[0]?.url,
     "width": {
       "@type": "Distance",
@@ -117,16 +115,10 @@ export const SculptureDetailPage: React.FC = () => {
     "depth": {
       "@type": "Distance",
       "name": `${sculpture.dimensions.depth_cm} см`
-    },
-    "offers": {
-      "@type": "Offer",
-      "price": sculpture.price_uah,
-      "priceCurrency": "UAH",
-      "availability": isAvailable ? "https://schema.org/InStock" : "https://schema.org/SoldOut"
     }
   };
 
-  const seoDescription = `${title} (${sculpture.year}) — ${edition}. ${material}. ${story.slice(0, 140)}...`;
+  const seoDescription = `${title} (${sculpture.year}) — ${edition}. ${material}.`;
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
@@ -223,17 +215,6 @@ export const SculptureDetailPage: React.FC = () => {
             <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-gallery-ink font-medium leading-[1.12]">
               {title}
             </h1>
-
-            <div className="flex items-baseline space-x-3 pt-1">
-              <span className="text-2xl sm:text-3xl font-medium text-gallery-ink tabular-nums">
-                {sculpture.price_uah.toLocaleString()} ₴
-              </span>
-              {sculpture.price_eur && (
-                <span className="text-sm text-gallery-muted tabular-nums">
-                  (~{sculpture.price_eur} € / ${sculpture.price_usd})
-                </span>
-              )}
-            </div>
           </div>
 
           {/* Primary Action Button */}
@@ -297,16 +278,6 @@ export const SculptureDetailPage: React.FC = () => {
               <dt className="text-gallery-muted font-normal">{t.sculpture.material}</dt>
               <dd className="font-medium text-right sm:text-left">{material}</dd>
             </dl>
-          </div>
-
-          {/* Artist Story / Concept */}
-          <div className="pt-6 border-t border-gallery-border space-y-2">
-            <h2 className="text-xs uppercase tracking-museum font-semibold text-gallery-ink">
-              {t.sculpture.story}
-            </h2>
-            <p className="text-xs sm:text-sm text-gallery-muted leading-relaxed font-light font-sans">
-              {story}
-            </p>
           </div>
 
           {/* Delivery & Authenticity Guarantees */}
