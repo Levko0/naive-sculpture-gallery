@@ -10,7 +10,7 @@ export const dictionaries = {
     hero: {
       title: "Галерея Наївного Мистецтва",
       subtitle: "Авторська кам'яна скульптура у традиції українського наїву",
-      description: "Простір тихого споглядання. Кожну скульптуру Рустама Жураєва висічено вручну з пісковику, мармуру, базальту чи габро в єдиному екземплярі — зі збереженням живої фактури каменю та щирого характеру українського фольклору.",
+      description: "Авторські скульптури Рустама Жураєва – це поєднання природної краси каменю, художнього задуму та української культурної спадщини. Кожна робота створена вручну в єдиному екземплярі з пісковику, мармуру, базальту або іншого каменю, зберігаючи неповторну фактуру матеріалу, індивідуальний характер та глибину художнього образу.",
       viewCatalog: "Переглянути колекцію",
       philosophyBadge: "Оригінальні роботи • Природний камінь",
     },
@@ -191,7 +191,7 @@ export const dictionaries = {
     hero: {
       title: "Naive Art Sculpture Gallery",
       subtitle: "Original hand-carved stone sculpture in the Ukrainian naive tradition",
-      description: "A serene museum sanctuary. Each sculpture by Rustam Zhuraiev is hand-carved from sandstone, marble, basalt or gabbro as a unique original — preserving the living texture of stone and the candid character of Ukrainian folk imagination.",
+      description: "Original stone sculptures by Rustam Zhuraiev unite the natural beauty of stone, artistic vision, and Ukrainian cultural heritage. Each work is hand-carved as a unique original from sandstone, marble, basalt, or other natural stone — preserving the unmistakable texture of the material, its individual character, and the depth of the artistic image.",
       viewCatalog: "Explore Collection",
       philosophyBadge: "Original Works • Natural Stone",
     },
