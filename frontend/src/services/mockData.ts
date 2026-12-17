@@ -1188,5 +1188,221 @@ export const INITIAL_MOCK_SCULPTURES: Sculpture[] = [
     "is_featured": true,
     "created_at": "2026-12-08T13:46:10Z",
     "updated_at": "2026-12-08T13:46:10Z"
+  },
+  {
+    "id": "sculpt-040",
+    "slug": "maty-z-dytiam-bazalt",
+    "title_ua": "Мати з дитям",
+    "title_en": "Mother and Child",
+    "story_ua": "Камерна скульптура з базальту, у якій образ матері, що ніжно пригортає дитя, народжується з цільної кам’яної форми. Світла патина та жива фактура долота підкреслюють теплоту обіймів і тихий, глибокий спокій материнства.",
+    "story_en": "An intimate basalt sculpture portraying a mother gently cradling her child within a unified stone form. The light weathered patina and tactile chisel marks highlight the quiet warmth and serenity of maternal devotion.",
+    "material_ua": "Базальт",
+    "material_en": "Basalt",
+    "year": 2025,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 0,
+    "price_eur": 0,
+    "price_usd": 0,
+    "dimensions": {
+      "height_cm": 17.0,
+      "width_cm": 12.0,
+      "depth_cm": 9.0,
+      "weight_kg": 3.2
+    },
+    "photos": [
+      {
+        "url": "/sculptures/maty-z-dytiam-bazalt.webp",
+        "alt_ua": "Мати з дитям — скульптура з базальту, 17×12×9 см, 2025",
+        "alt_en": "Mother and Child — basalt sculpture, 17×12×9 cm, 2025",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 34,
+    "is_featured": true,
+    "created_at": "2026-12-17T08:20:00Z",
+    "updated_at": "2026-12-17T08:20:00Z"
+  },
+  {
+    "id": "sculpt-041",
+    "slug": "pokrova-vapniak",
+    "title_ua": "Покрова",
+    "title_en": "Pokrova (The Holy Mantle)",
+    "story_ua": "Монументальна сакральна композиція з вапняку, присвячена образу Святої Покрови. Схилений лик Богородиці огортає постаті молільників під своїм покровом, а природні відтінки й фактура старовинного каменю надають роботі духу давньої народної святині.",
+    "story_en": "A monumental limestone sacred relief devoted to the Holy Protection (Pokrova). The gently inclined visage of the Theotokos shelters the figures gathered beneath her mantle, while natural stone weathering lends the work the spirit of an ancient shrine.",
+    "material_ua": "Вапняк",
+    "material_en": "Limestone",
+    "year": 2025,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 0,
+    "price_eur": 0,
+    "price_usd": 0,
+    "dimensions": {
+      "height_cm": 52.0,
+      "width_cm": 42.0,
+      "depth_cm": 21.0,
+      "weight_kg": 38.0
+    },
+    "photos": [
+      {
+        "url": "/sculptures/pokrova-vapniak.webp",
+        "alt_ua": "Покрова — сакральна скульптура з вапняку, 52×42×21 см, 2025",
+        "alt_en": "Pokrova (The Holy Mantle) — limestone sacred sculpture, 52×42×21 cm, 2025",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 35,
+    "is_featured": true,
+    "created_at": "2026-12-17T08:20:10Z",
+    "updated_at": "2026-12-17T08:20:10Z"
+  },
+  {
+    "id": "sculpt-042",
+    "slug": "rizdvo-piskovyk",
+    "title_ua": "Різдво",
+    "title_en": "Nativity",
+    "story_ua": "Тепла різдвяна композиція з червонувато-сірого пісковику. Богородиця із заплющеними очима дбайливо тримає сповите Немовля на руках, а згори до них схиляються два янгольські образи. Природне поєднання темних і теракотових шарів каменю створює атмосферу святої тиші та дива.",
+    "story_en": "A warm Nativity composition carved from reddish-grey sandstone. With closed eyes, the Mother gently cradles the swaddled Infant while two guardian figures lean in from above, unified by the natural terracotta and charcoal tones of the stone.",
+    "material_ua": "Пісковик",
+    "material_en": "Sandstone",
+    "year": 2026,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 0,
+    "price_eur": 0,
+    "price_usd": 0,
+    "dimensions": {
+      "height_cm": 48.0,
+      "width_cm": 31.0,
+      "depth_cm": 14.0,
+      "weight_kg": 22.0
+    },
+    "photos": [
+      {
+        "url": "/sculptures/rizdvo-piskovyk.webp",
+        "alt_ua": "Різдво — скульптура з пісковику, 48×31×14 см, 2026",
+        "alt_en": "Nativity — sandstone sculpture, 48×31×14 cm, 2026",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 36,
+    "is_featured": true,
+    "created_at": "2026-12-17T08:20:20Z",
+    "updated_at": "2026-12-17T08:20:20Z"
+  },
+  {
+    "id": "sculpt-043",
+    "slug": "sv-edihna-z-anhelom-piskovyk",
+    "title_ua": "Св. Едігна з ангелом",
+    "title_en": "St. Edigna with an Angel",
+    "story_ua": "Скульптурний образ блаженної Едігни — доньки Анни Ярославни та онуки Ярослава Мудрого — поруч із ангелом-охоронцем, висічений із пісковику. Коронована постать святої та тихий силует ангела зливаються у єдину кам’яну форму, наповнену лагідним спокоєм і духовною присутністю.",
+    "story_en": "A sandstone sculpture of Blessed Edigna—daughter of Anne of Kyiv and granddaughter of Yaroslav the Wise—accompanied by a guardian angel. The crowned figure of the saint and the quiet angel merge into a single stone form radiating serene spiritual presence.",
+    "material_ua": "Пісковик",
+    "material_en": "Sandstone",
+    "year": 2025,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 0,
+    "price_eur": 0,
+    "price_usd": 0,
+    "dimensions": {
+      "height_cm": 24.0,
+      "width_cm": 19.0,
+      "depth_cm": 13.0,
+      "weight_kg": 6.5
+    },
+    "photos": [
+      {
+        "url": "/sculptures/sv-edihna-z-anhelom.webp",
+        "alt_ua": "Св. Едігна з ангелом — скульптура з пісковику, 24×19×13 см, 2025",
+        "alt_en": "St. Edigna with an Angel — sandstone sculpture, 24×19×13 cm, 2025",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 37,
+    "is_featured": true,
+    "created_at": "2026-12-17T08:20:30Z",
+    "updated_at": "2026-12-17T08:20:30Z"
+  },
+  {
+    "id": "sculpt-044",
+    "slug": "sv-edihna-vapniak",
+    "title_ua": "Св. Едігна",
+    "title_en": "St. Edigna",
+    "story_ua": "Скульптурний портрет святої Едігни, вирізьблений зі світлого вапняку. Виразні риси обличчя, вінчальна корона та різьблений напис на основі звертаються до середньовічної легенди про київську князівну, що присвятила своє життя тиші, зціленню та служінню людям.",
+    "story_en": "A sculpted bust of Saint Edigna carved from pale limestone. Her expressive features, ornate crown, and incised inscription at the base evoke the medieval legend of the Kyivan princess who devoted her life to quiet prayer, healing, and service.",
+    "material_ua": "Вапняк",
+    "material_en": "Limestone",
+    "year": 2025,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 0,
+    "price_eur": 0,
+    "price_usd": 0,
+    "dimensions": {
+      "height_cm": 32.0,
+      "width_cm": 26.0,
+      "depth_cm": 15.0,
+      "weight_kg": 11.5
+    },
+    "photos": [
+      {
+        "url": "/sculptures/sv-edihna-vapniak.webp",
+        "alt_ua": "Св. Едігна — скульптура з вапняку, 32×26×15 см, 2025",
+        "alt_en": "St. Edigna — limestone sculpture, 32×26×15 cm, 2025",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 38,
+    "is_featured": true,
+    "created_at": "2026-12-17T08:20:40Z",
+    "updated_at": "2026-12-17T08:20:40Z"
+  },
+  {
+    "id": "sculpt-045",
+    "slug": "sviata-edihna-piskovyk",
+    "title_ua": "Свята Едігна",
+    "title_en": "Saint Edigna",
+    "story_ua": "Повнофігурна скульптура Святої Едігни зі світлого пісковику. Стрункий силует у короні зі схиленим, замисленим ликом та дбайливо складеними руками на грудях втілює шляхетність, смирення і тихе світло народної сакральної пластики.",
+    "story_en": "A standing figure of Saint Edigna carved from pale sandstone. Her slender crowned silhouette, contemplative face with closed eyes, and hands folded gently at her chest embody grace, humility, and the quiet radiance of folk sacred sculpture.",
+    "material_ua": "Пісковик",
+    "material_en": "Sandstone",
+    "year": 2025,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 0,
+    "price_eur": 0,
+    "price_usd": 0,
+    "dimensions": {
+      "height_cm": 40.0,
+      "width_cm": 25.0,
+      "depth_cm": 13.0,
+      "weight_kg": 13.5
+    },
+    "photos": [
+      {
+        "url": "/sculptures/sviata-edihna-piskovyk.webp",
+        "alt_ua": "Свята Едігна — скульптура з пісковику, 40×25×13 см, 2025",
+        "alt_en": "Saint Edigna — sandstone sculpture, 40×25×13 cm, 2025",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 39,
+    "is_featured": true,
+    "created_at": "2026-12-17T08:20:50Z",
+    "updated_at": "2026-12-17T08:20:50Z"
   }
 ];
