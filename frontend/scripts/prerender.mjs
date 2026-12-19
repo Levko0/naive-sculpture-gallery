@@ -41,6 +41,18 @@ if (sculptures.length === 0) {
   }
 }
 
+// Read event posts from eventsData.ts
+let eventPosts = [];
+try {
+  const eventsFile = fs.readFileSync(toAbsolute('src/data/eventsData.ts'), 'utf-8');
+  const eventsMatch = eventsFile.match(/EVENT_POSTS:\s*EventPost\[\]\s*=\s*(\[[\s\S]*?\]);/);
+  if (eventsMatch) {
+    eventPosts = JSON.parse(eventsMatch[1]);
+  }
+} catch (err) {
+  console.warn('Could not parse eventsData.ts:', err.message);
+}
+
 // Parse JPEG width/height from file buffer (SOF0/SOF2 markers)
 function getJpegDimensions(filePath) {
   try {
@@ -110,6 +122,12 @@ const routes = [
     title: "Колекційний архів робіт | Рустам Жураєв",
     description: "Архів кам'яних скульптур Рустама Жураєва, що знайшли свій дім у приватних колекціях. Можливість замовити авторську варіацію твору.",
     image: '/sculptures/anhelyk.webp',
+  },
+  {
+    url: '/events',
+    title: "Події та проєкти | Рустам Жураєв",
+    description: "Події, виставки, різдвяні вертепи та нові проєкти скульптурної майстерні Рустама Жураєва у Львові.",
+    image: eventPosts[0]?.photos?.[0]?.url || '/sculptures/anhelyk.webp',
   },
   {
     url: '/about',
@@ -203,6 +221,32 @@ for (const s of sculptures) {
           ]
         }
       ]
+    }
+  });
+}
+
+// Add each event post
+for (const post of eventPosts) {
+  const postUrl = `${DOMAIN}/events/${post.slug}`;
+  routes.push({
+    url: `/events/${post.slug}`,
+    title: `${post.title_ua} | Рустам Жураєв`,
+    description: post.excerpt_ua,
+    image: post.photos?.[0]?.url || '/sculptures/anhelyk.webp',
+    type: 'article',
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": post.title_ua,
+      "description": post.excerpt_ua,
+      "datePublished": post.date,
+      "url": postUrl,
+      "author": {
+        "@type": "Person",
+        "name": "Рустам Жураєв",
+        "url": `${DOMAIN}/about`
+      },
+      "image": post.photos?.[0]?.url ? `${DOMAIN}${post.photos[0].url}` : undefined
     }
   });
 }

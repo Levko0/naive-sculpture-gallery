@@ -3,6 +3,7 @@ export const dictionaries = {
     nav: {
       works: "Роботи",
       archive: "Архів",
+      events: "Події",
       about: "Про автора",
       contact: "Контакти",
       admin: "Кабінет",
@@ -184,6 +185,7 @@ export const dictionaries = {
     nav: {
       works: "Works",
       archive: "Archive",
+      events: "Events",
       about: "About",
       contact: "Contact",
       admin: "Admin",

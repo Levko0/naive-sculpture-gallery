@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useLanguage } from '../../context/LanguageContext';
-import { Sparkles, Archive, User, Mail } from 'lucide-react';
+import { Sparkles, Archive, CalendarDays, User, Mail } from 'lucide-react';
 
 export const BottomNav: React.FC = () => {
   const { t } = useLanguage();
@@ -19,6 +19,12 @@ export const BottomNav: React.FC = () => {
       label: t.nav.archive,
       icon: Archive,
       isActive: location.pathname === '/archive',
+    },
+    {
+      to: '/events',
+      label: t.nav.events,
+      icon: CalendarDays,
+      isActive: location.pathname === '/events' || location.pathname.startsWith('/events/'),
     },
     {
       to: '/about',
@@ -39,7 +45,7 @@ export const BottomNav: React.FC = () => {
       aria-label="Мобільна навігація"
       className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-gallery-milk/95 backdrop-blur-md border-t border-gallery-border shadow-elevation pb-[max(env(safe-area-inset-bottom),0.5rem)] pt-1.5 transition-colors"
     >
-      <div className="grid grid-cols-4 max-w-md mx-auto px-2">
+      <div className="grid grid-cols-5 max-w-md mx-auto px-1">
         {navItems.map((item) => {
           const Icon = item.icon;
           return (

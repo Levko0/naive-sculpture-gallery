@@ -8,6 +8,8 @@ import { BottomNav } from './components/layout/BottomNav';
 import { HomePage } from './pages/HomePage';
 import { SculptureDetailPage } from './pages/SculptureDetailPage';
 import { ArchivePage } from './pages/ArchivePage';
+import { EventsPage } from './pages/EventsPage';
+import { EventDetailPage } from './pages/EventDetailPage';
 import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
 import { NotFoundPage } from './pages/NotFoundPage';
@@ -32,6 +34,8 @@ export const AppContent: React.FC = () => {
           <Route path="/" element={<HomePage />} />
           <Route path="/sculpture/:slug" element={<SculptureDetailPage />} />
           <Route path="/archive" element={<ArchivePage />} />
+          <Route path="/events" element={<EventsPage />} />
+          <Route path="/events/:slug" element={<EventDetailPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/admin/login" element={<AdminLoginPage />} />

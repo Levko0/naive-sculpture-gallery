@@ -6,7 +6,8 @@ export const Header: React.FC = () => {
   const { language, setLanguage, t } = useLanguage();
   const location = useLocation();
 
-  const isActive = (path: string) => location.pathname === path;
+  const isActive = (path: string) =>
+    path === '/' ? location.pathname === '/' : location.pathname === path || location.pathname.startsWith(`${path}/`);
 
   return (
     <header className="sticky top-0 z-40 bg-gallery-milk border-b border-gallery-border transition-colors">
@@ -46,6 +47,16 @@ export const Header: React.FC = () => {
               }`}
             >
               {t.nav.archive}
+            </Link>
+            <Link
+              to="/events"
+              className={`text-sm tracking-wide transition-colors min-h-[44px] flex items-center ${
+                isActive('/events')
+                  ? 'text-gallery-ink font-semibold border-b border-gallery-ink pb-0.5'
+                  : 'text-gallery-muted hover:text-gallery-ink'
+              }`}
+            >
+              {t.nav.events}
             </Link>
             <Link
               to="/about"

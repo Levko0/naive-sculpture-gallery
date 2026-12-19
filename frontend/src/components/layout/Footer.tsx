@@ -50,6 +50,14 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link
+                  to="/events"
+                  className="min-h-[44px] inline-flex items-center py-2 text-gallery-muted hover:text-gallery-ink transition-colors"
+                >
+                  {t.nav.events}
+                </Link>
+              </li>
+              <li>
+                <Link
                   to="/about"
                   className="min-h-[44px] inline-flex items-center py-2 text-gallery-muted hover:text-gallery-ink transition-colors"
                 >

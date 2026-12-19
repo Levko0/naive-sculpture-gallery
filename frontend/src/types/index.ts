@@ -113,3 +113,29 @@ export interface PresignedUploadResponse {
   file_key: string;
   public_url: string;
 }
+
+export type EventCategory = 'project' | 'exhibition' | 'studio';
+
+export interface EventPhoto {
+  url: string;
+  alt_ua: string;
+  alt_en: string;
+  caption_ua?: string;
+  caption_en?: string;
+}
+
+export interface EventPost {
+  id: string;
+  slug: string;
+  category: EventCategory;
+  date: string; // YYYY-MM-DD
+  location_ua?: string;
+  location_en?: string;
+  title_ua: string;
+  title_en: string;
+  excerpt_ua: string;
+  excerpt_en: string;
+  body_ua: string[];
+  body_en: string[];
+  photos: EventPhoto[];
+}
