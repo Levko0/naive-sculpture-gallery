@@ -1836,5 +1836,149 @@ export const INITIAL_MOCK_SCULPTURES: Sculpture[] = [
     "is_featured": true,
     "created_at": "2026-12-19T23:01:50Z",
     "updated_at": "2026-12-19T23:01:50Z"
+  },
+  {
+    "id": "sculpt-058",
+    "slug": "mamai-bazalt-2026",
+    "title_ua": "Мамай",
+    "title_en": "Cossack Mamai",
+    "story_ua": "Виразний камерний образ Козака Мамая, висічений із базальту. Вусатий козак із кобзою в руках органічно проступає з грубої, колотої брили каменю, де світлі прорізи підкреслюють ритм струн і спокійну силу народного філософа.",
+    "story_en": "An expressive basalt sculpture of Cossack Mamai playing his kobza. Emerging from a raw split block of stone, pale carved lines trace the strings and quiet strength of the beloved Ukrainian folk philosopher.",
+    "material_ua": "Базальт",
+    "material_en": "Basalt",
+    "year": 2026,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 0,
+    "price_eur": 0,
+    "price_usd": 0,
+    "dimensions": {
+      "height_cm": 27.0,
+      "width_cm": 24.0,
+      "depth_cm": 13.0,
+      "weight_kg": 9.5
+    },
+    "photos": [
+      {
+        "url": "/sculptures/mamai-bazalt-2026.webp",
+        "alt_ua": "Мамай — скульптура з базальту, 27×24×13 см, 2026",
+        "alt_en": "Cossack Mamai — basalt sculpture, 27×24×13 cm, 2026",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 52,
+    "is_featured": true,
+    "created_at": "2026-12-28T21:30:00Z",
+    "updated_at": "2026-12-28T21:30:00Z"
+  },
+  {
+    "id": "sculpt-059",
+    "slug": "kozak-piskovyk-80",
+    "title_ua": "Козак",
+    "title_en": "Cossack",
+    "story_ua": "Монументальна садово-паркова постать козака з пісковику. Довгі вуса, козацька сережка у вусі, натільний хрест і кам’яна шабля створюють колоритний, живий образ захисника у традиції українського наїву.",
+    "story_en": "A tall garden sculpture of a Ukrainian Cossack carved from sandstone. Complete with a sweeping mustache, earring, pectoral cross, and sword, the piece radiates proud folk character and protection.",
+    "material_ua": "Пісковик",
+    "material_en": "Sandstone",
+    "year": 2025,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 0,
+    "price_eur": 0,
+    "price_usd": 0,
+    "dimensions": {
+      "height_cm": 80.0,
+      "width_cm": 32.0,
+      "depth_cm": 30.0,
+      "weight_kg": 68.0
+    },
+    "photos": [
+      {
+        "url": "/sculptures/kozak-piskovyk-80.webp",
+        "alt_ua": "Козак — скульптура з пісковику, 80×32×30 см, 2025",
+        "alt_en": "Cossack — sandstone sculpture, 80×32×30 cm, 2025",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 53,
+    "is_featured": true,
+    "created_at": "2026-12-28T21:30:10Z",
+    "updated_at": "2026-12-28T21:30:10Z"
+  },
+  {
+    "id": "sculpt-060",
+    "slug": "panda-piskovyk",
+    "title_ua": "Панда",
+    "title_en": "Panda",
+    "story_ua": "Добродушна садова скульптура панди, висічена з сірого пісковику. М’які округлі форми, складені на грудях лапи та лагідна усмішка наповнюють роботу безпосереднім теплом і наївною чарівністю.",
+    "story_en": "A warm-hearted garden sculpture of a panda carved from grey sandstone. Soft rounded forms, folded paws, and a gentle smile fill the piece with playful naive charm.",
+    "material_ua": "Пісковик",
+    "material_en": "Sandstone",
+    "year": 2025,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 0,
+    "price_eur": 0,
+    "price_usd": 0,
+    "dimensions": {
+      "height_cm": 43.0,
+      "width_cm": 32.0,
+      "depth_cm": 21.0,
+      "weight_kg": 28.0
+    },
+    "photos": [
+      {
+        "url": "/sculptures/panda-piskovyk.webp",
+        "alt_ua": "Панда — скульптура з пісковику, 43×32×21 см, 2025",
+        "alt_en": "Panda — sandstone sculpture, 43×32×21 cm, 2025",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 54,
+    "is_featured": true,
+    "created_at": "2026-12-28T21:30:20Z",
+    "updated_at": "2026-12-28T21:30:20Z"
+  },
+  {
+    "id": "sculpt-061",
+    "slug": "monakh-piskovyk-2025",
+    "title_ua": "Монах",
+    "title_en": "Monk",
+    "story_ua": "Струнка споглядальна постать монаха, вирізьблена зі смугастого пісковику з теплими вохристими прожилками. Заплющені очі та смиренно складені руки дарують образу глибоку внутрішню тишу й зосередженість.",
+    "story_en": "A slender, contemplative figure of a monk carved from banded sandstone with warm ochre veins. Closed eyes and humbly folded hands lend the sculpture profound inner stillness.",
+    "material_ua": "Пісковик",
+    "material_en": "Sandstone",
+    "year": 2025,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 0,
+    "price_eur": 0,
+    "price_usd": 0,
+    "dimensions": {
+      "height_cm": 40.0,
+      "width_cm": 9.0,
+      "depth_cm": 8.0,
+      "weight_kg": 4.1
+    },
+    "photos": [
+      {
+        "url": "/sculptures/monakh-piskovyk-2025.webp",
+        "alt_ua": "Монах — скульптура з пісковику, 40×9×8 см, 2025",
+        "alt_en": "Monk — sandstone sculpture, 40×9×8 cm, 2025",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 55,
+    "is_featured": true,
+    "created_at": "2026-12-28T21:30:30Z",
+    "updated_at": "2026-12-28T21:30:30Z"
   }
 ];

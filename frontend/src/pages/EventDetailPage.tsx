@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, Calendar, MapPin, X, ChevronLeft, ChevronRight, Maximize2 } from 'lucide-react';
+import { ArrowLeft, Calendar, MapPin, X, ChevronLeft, ChevronRight, Maximize2, ExternalLink } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { EVENT_POSTS } from '../data/eventsData';
 import { EventCategory } from '../types';
@@ -97,6 +97,15 @@ export const EventDetailPage: React.FC = () => {
           <span className="inline-flex items-center px-3 py-1 rounded-full font-medium bg-gallery-stone text-gallery-ink border border-gallery-border/70">
             {CATEGORY_LABELS[post.category][language]}
           </span>
+          {post.is_ongoing && (
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-medium bg-emerald-950/90 text-emerald-50 border border-emerald-500/30">
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400" />
+              </span>
+              {isUA ? 'Триває зараз' : 'Ongoing'}
+            </span>
+          )}
           <span className="inline-flex items-center gap-1.5">
             <Calendar className="w-3.5 h-3.5" />
             {formatDate(post.date, language)}
@@ -146,6 +155,24 @@ export const EventDetailPage: React.FC = () => {
           <p key={idx}>{paragraph}</p>
         ))}
       </div>
+
+      {/* External Article Link */}
+      {post.external_url && (
+        <div className="mt-8">
+          <a
+            href={post.external_url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-gallery-ink text-gallery-milk text-xs font-medium uppercase tracking-museum hover:bg-neutral-800 transition-colors"
+          >
+            <span>
+              {(isUA ? post.external_label_ua : post.external_label_en) ||
+                (isUA ? 'Детальніше про подію' : 'Read full article')}
+            </span>
+            <ExternalLink className="w-3.5 h-3.5" />
+          </a>
+        </div>
+      )}
 
       {/* Additional Photos Gallery */}
       {post.photos.length > 1 && (

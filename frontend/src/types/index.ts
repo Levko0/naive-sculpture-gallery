@@ -129,8 +129,12 @@ export interface EventPost {
   slug: string;
   category: EventCategory;
   date: string; // YYYY-MM-DD
+  is_ongoing?: boolean;
   location_ua?: string;
   location_en?: string;
+  external_url?: string;
+  external_label_ua?: string;
+  external_label_en?: string;
   title_ua: string;
   title_en: string;
   excerpt_ua: string;

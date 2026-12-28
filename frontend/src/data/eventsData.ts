@@ -2,6 +2,41 @@ import { EventPost } from '../types';
 
 export const EVENT_POSTS: EventPost[] = [
   {
+    "id": "event-004",
+    "slug": "vertep-tsentr-sheptytskoho-uku",
+    "category": "exhibition",
+    "date": "2026-12-28",
+    "is_ongoing": true,
+    "location_ua": "Центр Шептицького УКУ, Львів",
+    "location_en": "Sheptytsky Center, UCU, Lviv",
+    "external_url": "https://ucu.edu.ua/news/rizdvyana-istoriya-vysichena-v-kameni-tsentr-sheptytskogo-prykrasyv-unikalnyj-vertep-ruchnoyi-roboty/",
+    "external_label_ua": "Читати новину на сайті УКУ",
+    "external_label_en": "Read article on UCU website",
+    "title_ua": "Різдвяна історія, висічена в камені: вертеп у Центрі Шептицького УКУ",
+    "title_en": "A Christmas Story Carved in Stone: Nativity Scene at UCU Sheptytsky Center",
+    "excerpt_ua": "У Центрі Шептицького Українського католицького університету у Львові триває експозиція унікального кам’яного вертепу ручної роботи Рустама Жураєва з теребовлянського пісковику.",
+    "excerpt_en": "Now on view at the Sheptytsky Center of the Ukrainian Catholic University in Lviv: Rustam Zhuraiev’s hand-carved Terebovlia sandstone Nativity scene set against the modern university space.",
+    "body_ua": [
+      "У Центрі Шептицького Українського католицького університету у Львові триває виставка авторського кам’яного вертепу, створеного Рустамом Жураєвим із теребовлянського пісковику та металу.",
+      "Скульптурна інсталяція об’єднує Святу Родину, ангела, царів-волхвів, колядника з різдвяною звіздою та традиційних персонажів українського вертепу. Фігури встановлені на масивних дерев’яних брилах, наданих колегами з Львівського скансену (Шевченківського гаю), що створює живий контраст із мінімалістичним бетонним інтер’єром Центру Шептицького.",
+      "Природний камінь у цій композиції символізує простоту, аскетичність і повернення до першооснов Різдва — тиші, світла та надії. Запрошуємо відвідати Центр Шептицького УКУ та побачити вертеп наживо."
+    ],
+    "body_en": [
+      "An exhibition featuring Rustam Zhuraiev’s hand-carved Nativity scene made of Terebovlia sandstone and metal is currently on view at the Sheptytsky Center of the Ukrainian Catholic University (UCU) in Lviv.",
+      "The sculptural installation brings together the Holy Family, an angel, the Three Kings, a caroler with a Christmas star, and traditional characters of the Ukrainian vertep. Mounted on weathered wooden beams generously provided by the Lviv Skansen (Shevchenkivskyi Hai), the stone figures create a striking dialogue with the modern concrete architecture of the Sheptytsky Center.",
+      "In this composition, raw natural stone speaks of simplicity, stillness, and a return to the deepest foundations of Christmas — light, presence, and hope. Visitors are warmly invited to experience the installation in person at UCU."
+    ],
+    "photos": [
+      {
+        "url": "/events/vertep-tsentr-sheptytskoho-uku.webp",
+        "alt_ua": "Кам’яний вертеп Рустама Жураєва у Центрі Шептицького УКУ у Львові",
+        "alt_en": "Stone Nativity scene by Rustam Zhuraiev at the Sheptytsky Center, UCU, Lviv",
+        "caption_ua": "Експозиція кам’яного вертепу Рустама Жураєва у Центрі Шептицького УКУ, Львів. Виставка триває.",
+        "caption_en": "Rustam Zhuraiev’s stone Nativity scene on view at the Sheptytsky Center, UCU, Lviv."
+      }
+    ]
+  },
+  {
     "id": "event-003",
     "slug": "vertep-kamin-shcho-promovliaie",
     "category": "project",

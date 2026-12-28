@@ -108,10 +108,19 @@ export const EventsPage: React.FC = () => {
                   loading={index < 2 ? 'eager' : 'lazy'}
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
-                <div className="absolute top-3 left-3 z-10">
+                <div className="absolute top-3 left-3 z-10 flex flex-wrap items-center gap-2">
                   <span className="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-medium tracking-wide bg-gallery-milk/90 backdrop-blur-sm text-gallery-ink border border-gallery-border/70">
                     {CATEGORY_LABELS[post.category][language]}
                   </span>
+                  {post.is_ongoing && (
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-medium tracking-wide bg-emerald-950/85 backdrop-blur-sm text-emerald-50 border border-emerald-400/30">
+                      <span className="relative flex h-2 w-2">
+                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+                        <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400" />
+                      </span>
+                      {isUA ? 'Триває зараз' : 'Ongoing'}
+                    </span>
+                  )}
                 </div>
               </Link>
 
