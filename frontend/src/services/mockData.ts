@@ -1428,7 +1428,7 @@ export const INITIAL_MOCK_SCULPTURES: Sculpture[] = [
     },
     "photos": [
       {
-        "url": "/sculptures/hutsulska-rodyna-piskovyk.webp",
+        "url": "/sculptures/hutsulska-rodyna-piskovyk-v2.webp",
         "alt_ua": "Гуцульська родина — скульптура з пісковику, 40×80×20 см, 2025",
         "alt_en": "Hutsul Family — sandstone sculpture, 40×80×20 cm, 2025",
         "is_cover": true,
@@ -1464,7 +1464,7 @@ export const INITIAL_MOCK_SCULPTURES: Sculpture[] = [
     },
     "photos": [
       {
-        "url": "/sculptures/pislia-kontsertu-piskovyk.webp",
+        "url": "/sculptures/pislia-kontsertu-piskovyk-v2.webp",
         "alt_ua": "Після концерту — скульптура з пісковику, 112×40×30 см, 2025",
         "alt_en": "After the Concert — sandstone sculpture, 112×40×30 cm, 2025",
         "is_cover": true,
@@ -1500,7 +1500,7 @@ export const INITIAL_MOCK_SCULPTURES: Sculpture[] = [
     },
     "photos": [
       {
-        "url": "/sculptures/lev-piskovyk.webp",
+        "url": "/sculptures/lev-piskovyk-v2.webp",
         "alt_ua": "Лев — скульптура з пісковику, 17×8×7 см, 2025",
         "alt_en": "Lion — sandstone sculpture, 17×8×7 cm, 2025",
         "is_cover": true,
@@ -1536,7 +1536,7 @@ export const INITIAL_MOCK_SCULPTURES: Sculpture[] = [
     },
     "photos": [
       {
-        "url": "/sculptures/kozak-drimaie-2025.webp",
+        "url": "/sculptures/kozak-drimaie-2025-v2.webp",
         "alt_ua": "Козак дрімає — скульптура з пісковику, 30×11×9 см, 2025",
         "alt_en": "Drowsing Cossack — sandstone sculpture, 30×11×9 cm, 2025",
         "is_cover": true,
@@ -1572,7 +1572,7 @@ export const INITIAL_MOCK_SCULPTURES: Sculpture[] = [
     },
     "photos": [
       {
-        "url": "/sculptures/kozak-piskovyk-2025.webp",
+        "url": "/sculptures/kozak-piskovyk-2025-v2.webp",
         "alt_ua": "Козак — скульптура з пісковику, 22×10×8 см, 2025",
         "alt_en": "Cossack — sandstone sculpture, 22×10×8 cm, 2025",
         "is_cover": true,
