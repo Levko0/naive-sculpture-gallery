@@ -1980,5 +1980,41 @@ export const INITIAL_MOCK_SCULPTURES: Sculpture[] = [
     "is_featured": true,
     "created_at": "2026-12-28T21:30:30Z",
     "updated_at": "2026-12-28T21:30:30Z"
+  },
+  {
+    "id": "sculpt-062",
+    "slug": "zvizdar-koliadnyk-piskovyk",
+    "title_ua": "Звіздар колядник",
+    "title_en": "Star-Bearer Caroler",
+    "story_ua": "Світлий різдвяний образ звіздаря-колядника, вирізьблений із теплого пісковику та доповнений тонкою металевою восьмикутною звіздою. Схилена голова, заплющені очі та дбайливо стиснуте древко звізди передають тиху радість української коляди й різдвяного благовістя.",
+    "story_en": "A luminous Christmas figure of a traditional Ukrainian star-bearer caroler carved from warm sandstone and paired with a delicate metal eight-pointed star. With closed eyes and gently clasped hands holding the staff, the sculpture captures the quiet joy of caroling and the festive tidings of Christmas.",
+    "material_ua": "Пісковик",
+    "material_en": "Sandstone",
+    "year": 2026,
+    "edition_ua": "Єдиний екземпляр",
+    "edition_en": "Unique original",
+    "price_uah": 0,
+    "price_eur": 0,
+    "price_usd": 0,
+    "dimensions": {
+      "height_cm": 38.0,
+      "width_cm": 14.0,
+      "depth_cm": 13.0,
+      "weight_kg": 6.4
+    },
+    "photos": [
+      {
+        "url": "/sculptures/zvizdar-koliadnyk-piskovyk.webp",
+        "alt_ua": "Звіздар колядник — скульптура з пісковику з металевою звіздою, 38×14×13 см, 2026",
+        "alt_en": "Star-Bearer Caroler — sandstone sculpture with metal star, 38×14×13 cm, 2026",
+        "is_cover": true,
+        "display_order": 0
+      }
+    ],
+    "status": "SOLD",
+    "display_order": 56,
+    "is_featured": true,
+    "created_at": "2026-12-28T22:35:00Z",
+    "updated_at": "2026-12-28T22:35:00Z"
   }
 ];
