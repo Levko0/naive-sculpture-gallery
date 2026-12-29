@@ -1,13 +1,15 @@
 import React from 'react';
 import { SculptureStatus } from '../../types';
 import { useLanguage } from '../../context/LanguageContext';
+import { CollectionType } from '../../utils/collectionType';
 
 interface BadgeProps {
   status: SculptureStatus;
+  collectionType?: CollectionType;
   size?: 'sm' | 'md';
 }
 
-export const StatusBadge: React.FC<BadgeProps> = ({ status, size = 'md' }) => {
+export const StatusBadge: React.FC<BadgeProps> = ({ status, collectionType, size = 'md' }) => {
   const { t } = useLanguage();
 
   const sizeClasses = size === 'sm' ? 'px-2 py-0.5 text-xs' : 'px-2.5 py-1 text-xs';
@@ -34,13 +36,24 @@ export const StatusBadge: React.FC<BadgeProps> = ({ status, size = 'md' }) => {
     );
   }
 
-  // SOLD
+  // SOLD -> Museum or Private Collection
+  if (collectionType === 'MUSEUM') {
+    return (
+      <span
+        className={`inline-flex items-center font-medium rounded-full bg-[#EEF0F4] text-[#3B4658] border border-[#D4DAE4] tracking-wide ${sizeClasses}`}
+      >
+        <span className="w-1.5 h-1.5 rounded-full bg-[#3B4658] mr-1.5" />
+        {t.sculpture.museumCollection}
+      </span>
+    );
+  }
+
   return (
     <span
       className={`inline-flex items-center font-medium rounded-full bg-badge-soldBg text-badge-sold border border-[#E4DFDF] tracking-wide ${sizeClasses}`}
     >
       <span className="w-1.5 h-1.5 rounded-full bg-badge-sold mr-1.5" />
-      {t.sculpture.sold}
+      {t.sculpture.privateCollection}
     </span>
   );
 };

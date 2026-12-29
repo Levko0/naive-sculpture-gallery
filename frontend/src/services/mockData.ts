@@ -1471,7 +1471,7 @@ export const INITIAL_MOCK_SCULPTURES: Sculpture[] = [
         "display_order": 0
       }
     ],
-    "status": "SOLD",
+    "status": "AVAILABLE",
     "display_order": 41,
     "is_featured": true,
     "created_at": "2026-12-19T23:00:10Z",
@@ -1615,7 +1615,7 @@ export const INITIAL_MOCK_SCULPTURES: Sculpture[] = [
         "display_order": 0
       }
     ],
-    "status": "SOLD",
+    "status": "AVAILABLE",
     "display_order": 45,
     "is_featured": true,
     "created_at": "2026-12-19T23:00:50Z",

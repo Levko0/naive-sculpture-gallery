@@ -4,6 +4,7 @@ import { Sculpture } from '../../types';
 import { useLanguage } from '../../context/LanguageContext';
 import { StatusBadge } from '../common/Badge';
 import { ImageWithFallback } from '../common/ImageWithFallback';
+import { getCollectionType } from '../../utils/collectionType';
 
 interface SculptureCardProps {
   sculpture: Sculpture;
@@ -21,6 +22,7 @@ export const SculptureCard: React.FC<SculptureCardProps> = ({ sculpture, index }
     'https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=1200&q=85';
 
   const { height_cm, width_cm, depth_cm } = sculpture.dimensions;
+  const collectionType = getCollectionType(sculpture);
 
   const isAboveTheFold = index !== undefined && index < 4;
   const altText =
@@ -46,7 +48,7 @@ export const SculptureCard: React.FC<SculptureCardProps> = ({ sculpture, index }
 
         {/* Floating status badge */}
         <div className="absolute top-3 right-3 z-10">
-          <StatusBadge status={sculpture.status} size="sm" />
+          <StatusBadge status={sculpture.status} collectionType={collectionType} size="sm" />
         </div>
       </Link>
 
@@ -75,7 +77,9 @@ export const SculptureCard: React.FC<SculptureCardProps> = ({ sculpture, index }
 
           {sculpture.status === 'SOLD' && (
             <div className="font-medium text-gallery-ink text-sm">
-              <span className="text-gallery-muted italic">{t.sculpture.sold}</span>
+              <span className="text-gallery-muted italic">
+                {collectionType === 'MUSEUM' ? t.sculpture.museumCollection : t.sculpture.privateCollection}
+              </span>
             </div>
           )}
         </div>

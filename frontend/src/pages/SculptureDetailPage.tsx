@@ -4,6 +4,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { Sculpture, PhotoItem } from '../types';
 import { fetchSculptureBySlug, getLocalSculptures } from '../services/api';
 import { StatusBadge } from '../components/common/Badge';
+import { getCollectionType } from '../utils/collectionType';
 import { Button } from '../components/common/Button';
 import { Lightbox } from '../components/gallery/Lightbox';
 import { AcquisitionModal } from '../components/order/AcquisitionModal';
@@ -209,7 +210,7 @@ export const SculptureDetailPage: React.FC = () => {
               <span className="text-xs font-semibold uppercase tracking-museum text-gallery-muted">
                 {edition}
               </span>
-              <StatusBadge status={sculpture.status} size="md" />
+              <StatusBadge status={sculpture.status} collectionType={getCollectionType(sculpture)} size="md" />
             </div>
 
             <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-gallery-ink font-medium leading-[1.12]">
@@ -236,7 +237,9 @@ export const SculptureDetailPage: React.FC = () => {
                 <div className="p-3 bg-gallery-stone border border-gallery-border text-xs text-gallery-muted">
                   {sculpture.status === 'RESERVED'
                     ? t.sculpture.reservedNotice
-                    : t.sculpture.soldNotice}
+                    : getCollectionType(sculpture) === 'MUSEUM'
+                      ? t.sculpture.museumNotice
+                      : t.sculpture.privateNotice}
                 </div>
                 <Button
                   variant="outline"
