@@ -41,8 +41,9 @@ export const EVENT_POSTS: EventPost[] = [
     "slug": "vertep-kamin-shcho-promovliaie",
     "category": "project",
     "date": "2026-12-19",
-    "location_ua": "Пісковик, золочений метал • 2025",
-    "location_en": "Sandstone, gilded metal • 2025",
+    "is_ongoing": true,
+    "location_ua": "с. Демня, Львівщина",
+    "location_en": "Demnia, Lviv Region",
     "title_ua": "Вертеп: камінь, що промовляє тишею Різдва",
     "title_en": "Nativity: Stone Speaking in the Silence of Christmas",
     "excerpt_ua": "Композиція «Вертеп» є сучасним переосмисленням різдвяної сцени, виконаним мовою первісної кам’яної пластики. Пісковик, 2025, звізда — золочений метал.",
@@ -66,8 +67,8 @@ export const EVENT_POSTS: EventPost[] = [
         "url": "/events/vertep-kamin-shcho-promovliaie.webp",
         "alt_ua": "Вертеп: камінь, що промовляє тишею Різдва — пісковик, золочений метал, Рустам Жураєв",
         "alt_en": "Nativity: Stone Speaking in the Silence of Christmas — sandstone and gilded metal by Rustam Zhuraiev",
-        "caption_ua": "«Вертеп: камінь, що промовляє тишею Різдва» — пісковик, звізда з золоченого металу, 2025.",
-        "caption_en": "“Nativity: Stone Speaking in the Silence of Christmas” — sandstone, gilded metal star, 2025."
+        "caption_ua": "«Вертеп: камінь, що промовляє тишею Різдва» — с. Демня, Львівщина (пісковик, звізда з золоченого металу, 2025).",
+        "caption_en": "“Nativity: Stone Speaking in the Silence of Christmas” — Demnia, Lviv Region (sandstone, gilded metal star, 2025)."
       }
     ]
   },
@@ -76,6 +77,7 @@ export const EVENT_POSTS: EventPost[] = [
     "slug": "vertep-tserkva-sheptytskoho",
     "category": "project",
     "date": "2026-12-19",
+    "is_ongoing": true,
     "location_ua": "Храм бл. Климентія Шептицького, Львів",
     "location_en": "Church of Bl. Klymentii Sheptytskyi, Lviv",
     "title_ua": "Кам’яний вертеп у храмі бл. Климентія Шептицького",
@@ -107,6 +109,7 @@ export const EVENT_POSTS: EventPost[] = [
     "slug": "vertep-shevchenkivskyi-hai",
     "category": "exhibition",
     "date": "2026-12-17",
+    "is_ongoing": true,
     "location_ua": "Шевченківський гай (Львівський скансен)",
     "location_en": "Shevchenkivskyi Hai (Lviv Skansen)",
     "title_ua": "Різдвяний вертеп у Шевченківському гаю",
