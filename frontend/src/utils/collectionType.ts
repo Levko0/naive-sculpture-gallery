@@ -24,6 +24,10 @@ export const MUSEUM_COLLECTION_SLUGS = new Set<string>([
   'sv-edihna-z-anhelom-piskovyk',
   'tsar-piskovyk-167',
   'zub-marmur',
+  'anhel-korona-tyshi',
+  'pokrova-z-kozakamy-bazalt',
+  'zvizdar-piskovyk-2025',
+  'arkhanhel-mykhail-piskovyk-2025',
 ]);
 
 export function getCollectionType(sculpture: { slug: string; collection_type?: CollectionType }): CollectionType {
